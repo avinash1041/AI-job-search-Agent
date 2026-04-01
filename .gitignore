@@ -1,0 +1,67 @@
+# 🔥 Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# 🔥 Virtual Environment
+.venv/
+venv/
+env/
+
+# 🔥 Environment Variables (VERY IMPORTANT)
+.env
+.env.*
+
+# 🔥 Logs
+*.log
+logs/
+
+# 🔥 OS Files
+.DS_Store
+Thumbs.db
+
+# 🔥 IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🔥 Build / Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 🔥 Jupyter Notebook
+.ipynb_checkpoints/
+
+# 🔥 Coverage / Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# 🔥 LangChain / AI Artifacts
+.langchain/
+langchain.db
+
+# 🔥 Temporary Files
+tmp/
+temp/
+
+# 🔥 SQLite DB (if used)
+*.sqlite3
+*.db
+
+# 🔥 Node (if you add React later)
+node_modules/
+package-lock.json
+yarn.lock
+
+# 🔥 Docker (optional)
+docker-compose.override.yml
+
+# 🔥 Misc
+*.bak
+*.tmp
